@@ -4,5 +4,5 @@
 ***
 # Cartelera
 ![Cartelera](https://i.postimg.cc/tR1DmFDk/Cartelera.jpg)
-
-
+# Peliculas
+![Peliculas](https://i.postimg.cc/4djvTFw5/kk.png)

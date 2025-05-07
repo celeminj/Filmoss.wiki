@@ -2,6 +2,7 @@
 ***
 ![Navbar](https://i.postimg.cc/595n8ftq/Captura.png)
 ***
+# Es una pagina web sobre Peliculas y cortometrajes, puedes pedir una peticion para que te suban tu pelicula de serie B, y te enseñan tus Cines disponibles y más cercanos.
 # Cartelera
 ![Cartelera](https://i.postimg.cc/tR1DmFDk/Cartelera.jpg)
 # Peliculas
